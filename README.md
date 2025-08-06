@@ -29,7 +29,7 @@ python app.py
 
 ### 3. 访问界面
 
-在浏览器中打开 http://localhost:5000
+在浏览器中打开 http://localhost:8080
 
 ## 支持的策略
 
