@@ -1,0 +1,7 @@
+flask
+flask-cors
+akshare>=1.17.29
+pandas
+numpy
+matplotlib
+plotly
